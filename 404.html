@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Documentation moved</title>
+<script>
+  const moved = {
+    "qpe-toolbox": "https://qpe-toolbox.quobly.io",
+    // "spinpulse": "https://spinpulse.quobly.io",   // keys in lowercase
+  };
+  const [, project = "", ...rest] = location.pathname.split("/");
+  const target = moved[project.toLowerCase()];
+  if (target) {
+    location.replace(target + "/" + rest.join("/") + location.search + location.hash);
+  }
+</script>
+<h1>This documentation has moved</h1>
+<ul>
+  <li><a href="https://qpe-toolbox.quobly.io/">qpe-toolbox</a></li>
+  <!-- <li><a href="https://spinpulse.quobly.io/">SpinPulse</a></li> -->
+</ul>
+<p>Source code: <a href="https://github.com/quobly">github.com/quobly</a></p>
+</html>
